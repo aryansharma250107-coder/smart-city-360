@@ -1,0 +1,6 @@
+{
+  "name": "SmartCity360",
+  "description": "Enterprise smart city management and citizen service platform connecting citizens, municipal departments, officers, field workers, and administrators.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
